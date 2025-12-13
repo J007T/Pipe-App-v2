@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>PurposeMobile Field Tools v2.0</title>
+    <meta name="description" content="Professional field calculator for pipeline construction QC">
+    <meta name="theme-color" content="#006699">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="PurposeMobile">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Application CSS -->
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+    <div class="app">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <div class="header-left">
+                    <h1><i class="fas fa-calculator"></i> Field Tools</h1>
+                    <p class="subtitle">v2.0-alpha</p>
+                </div>
+                <div class="header-right">
+                    <button id="themeToggle" class="btn-icon" aria-label="Toggle theme" title="Toggle theme">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Project Details Section -->
+        <section class="section project-details">
+            <div class="section-header">
+                <h2><i class="fas fa-info-circle"></i> Project Details</h2>
+            </div>
+            <div class="section-content">
+                <div class="form-group">
+                    <label for="projectName">
+                        Project Name
+                        <span class="required">*</span>
+                    </label>
+                    <input 
+                        type="text" 
+                        id="projectName" 
+                        placeholder="e.g., Westgate Subdivision"
+                        aria-label="Project Name"
+                    >
+                </div>
+                
+                <div class="form-group">
+                    <label for="projectStage">
+                        Stage
+                        <span class="required">*</span>
+                    </label>
+                    <input 
+                        type="text" 
+                        id="projectStage" 
+                        placeholder="e.g., Stage 7"
+                        aria-label="Project Stage"
+                    >
+                </div>
+            </div>
+        </section>
+
+        <!-- Tab Navigation -->
+        <nav class="tab-nav">
+            <button class="tab-button active" data-tab="pipelevelcheck">
+                <i class="fas fa-ruler-vertical"></i>
+                <span>Pipe Level</span>
+            </button>
+            <button class="tab-button" data-tab="laserconverter">
+                <i class="fas fa-bullseye"></i>
+                <span>Laser</span>
+            </button>
+            <button class="tab-button" data-tab="regrade">
+                <i class="fas fa-exchange-alt"></i>
+                <span>Regrade</span>
+            </button>
+            <button class="tab-button" data-tab="gradecheck">
+                <i class="fas fa-check-double"></i>
+                <span>Grade Check</span>
+            </button>
+            <button class="tab-button" data-tab="chainageil">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>Chainage IL</span>
+            </button>
+            <button class="tab-button" data-tab="generalnotes">
+                <i class="fas fa-sticky-note"></i>
+                <span>Notes</span>
+            </button>
+            <button class="tab-button" data-tab="unifiedpreview">
+                <i class="fas fa-file-alt"></i>
+                <span>Preview</span>
+            </button>
+        </nav>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            
+            <!-- PIPE LEVEL CHECK TAB -->
+            <div id="pipelevelcheck" class="tab-content active">
+                <div class="section">
+                    <div class="section-header">
+                        <h2><i class="fas fa-ruler-vertical"></i> Pipe Level Check</h2>
+                    </div>
+                    <div class="section-content">
+                        <p class="info-text">
+                            <i class="fas fa-info-circle"></i>
+                            Pipe Level Check tool will be built in Session 4
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- LASER CONVERTER TAB -->
+            <div id="laserconverter" class="tab-content">
+                <div class="section">
+                    <div class="section-header">
+                        <h2><i class="fas fa-bullseye"></i> Laser Converter</h2>
+                    </div>
+                    <div class="section-content">
+                        <p class="info-text">
+                            <i class="fas fa-info-circle"></i>
+                            Laser Converter tool will be built in Session 6
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- REGRADE TAB -->
+            <div id="regrade" class="tab-content">
+                <div class="section">
+                    <div class="section-header">
+                        <h2><i class="fas fa-exchange-alt"></i> Regrade Tool</h2>
+                    </div>
+                    <div class="section-content">
+                        <p class="info-text">
+                            <i class="fas fa-info-circle"></i>
+                            Regrade tool will be built in Session 7
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- GRADE CHECK TAB -->
+            <div id="gradecheck" class="tab-content">
+                <div class="section">
+                    <div class="section-header">
+                        <h2><i class="fas fa-check-double"></i> Grade Check</h2>
+                    </div>
+                    <div class="section-content">
+                        <p class="info-text">
+                            <i class="fas fa-info-circle"></i>
+                            Grade Check tool will be built in Session 8
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CHAINAGE IL TAB -->
+            <div id="chainageil" class="tab-content">
+                <div class="section">
+                    <div class="section-header">
+                        <h2><i class="fas fa-map-marker-alt"></i> Chainage IL Calculator</h2>
+                    </div>
+                    <div class="section-content">
+                        <p class="info-text">
+                            <i class="fas fa-info-circle"></i>
+                            Chainage IL tool will be built in Session 9
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- GENERAL NOTES TAB -->
+            <div id="generalnotes" class="tab-content">
+                <div class="section">
+                    <div class="section-header">
+                        <h2><i class="fas fa-sticky-note"></i> General Notes</h2>
+                    </div>
+                    <div class="section-content">
+                        <p class="info-text">
+                            <i class="fas fa-info-circle"></i>
+                            General Notes tool will be built in Session 10
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- UNIFIED PREVIEW TAB -->
+            <div id="unifiedpreview" class="tab-content">
+                <section class="section">
+                    <div class="section-header">
+                        <h2><i class="fas fa-file-alt"></i> Unified Field Report</h2>
+                        <button 
+                            id="copyUnifiedMessage" 
+                            class="btn btn-primary"
+                            aria-label="Copy report to clipboard"
+                        >
+                            <i class="fas fa-copy"></i>
+                            Copy Report
+                        </button>
+                    </div>
+                    <div class="section-content">
+                        <div class="form-group">
+                            <label for="unifiedMessage">
+                                Complete Field Report
+                                <span class="help-text">
+                                    Automatically generated from all tools above
+                                </span>
+                            </label>
+                            <textarea 
+                                id="unifiedMessage" 
+                                rows="20" 
+                                readonly
+                                placeholder="No data entered yet. Use the tools above to create your report."
+                                aria-label="Unified field report preview"
+                                class="unified-message-preview"
+                            ></textarea>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>PurposeMobile Field Tools v2.0-alpha.3</p>
+            <p class="footer-note">Professional field calculator for pipeline construction QC</p>
+        </footer>
+    </div>
+
+    <!-- Notification Container (created dynamically by ui.js) -->
+    <div id="notificationContainer" class="notification-container"></div>
+
+    <!-- Application JavaScript (ES6 Modules) -->
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>

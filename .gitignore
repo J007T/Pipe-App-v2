@@ -1,0 +1,18 @@
+﻿# OS junk
+Thumbs.db
+desktop.ini
+
+# Logs & temps
+*.log
+*.tmp
+
+# Editors / IDE
+.vscode/
+.idea/
+
+# Common build/output
+node_modules/
+dist/
+build/
+__pycache__/
+*.pyc
